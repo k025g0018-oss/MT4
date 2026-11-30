@@ -1,6 +1,6 @@
 ﻿#pragma once
 
-#include "Vector3.h"
+#include "Vector/Vector3.h"
 
 // ばねを表す構造体
 struct Spring {

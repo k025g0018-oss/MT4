@@ -1,8 +1,8 @@
 ﻿#pragma once
 
-#include "Vector2.h"
-#include "ScreenTransform2D.h"
-#include "JumpRamp.h"
+#include "Vector/Vector2.h"
+#include "ScreenTransform2D/ScreenTransform2D.h"
+#include "JumpRamp/JumpRamp.h"
 
 class Bike {
 public:

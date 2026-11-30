@@ -2,7 +2,7 @@
 
 #include <Novice.h>
 
-#include "Vector2.h"
+#include "Vector/Vector2.h"
 
 /// <summary>
 /// ワールド座標(m, y上向き) と スクリーン座標(px, y下向き) の変換

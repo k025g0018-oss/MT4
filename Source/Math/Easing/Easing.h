@@ -2,7 +2,8 @@
 
 #include <algorithm>
 #include <cmath>
-#include "Vector2.h"
+
+#include "Vector/Vector2.h"
 
 /// <summary>
 /// イージング計算

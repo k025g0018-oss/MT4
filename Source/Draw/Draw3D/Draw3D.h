@@ -1,7 +1,9 @@
 ﻿#pragma once
-#include "Vector3.h"
-#include "Matrix4x4.h"
-#include "Geometry3D.h"
+
+#include "Vector/Vector3.h"
+#include "Matrix4x4/Matrix4x4.h"
+#include "Geometry3D/Geometry3D.h"
+
 #include <cstdint>
 
 class Draw3D {

@@ -1,7 +1,7 @@
 ﻿#pragma once
 
-#include "Vector3.h"
-#include "Geometry3D.h"
+#include "Vector/Vector3.h"
+#include "Geometry3D/Geometry3D.h"
 
 struct Matrix4x4 {
 	float m[4][4];

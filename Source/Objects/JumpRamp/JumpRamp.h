@@ -1,7 +1,7 @@
 ﻿#pragma once
 
-#include "Vector2.h"
-#include "ScreenTransform2D.h"
+#include "Vector/Vector2.h"
+#include "ScreenTransform2D/ScreenTransform2D.h"
 
 /// <summary>
 /// ジャンプ台 f(x) = x^3/8 + x^2/4 (0 <= x <= 2)

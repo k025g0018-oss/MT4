@@ -1,9 +1,11 @@
 ﻿#include "Vector3.h"
+
 #include <Novice.h>
 #include <assert.h>
 #include <cmath>
-#include "Matrix4x4.h"
-#include "Geometry3D.h"
+
+#include "Matrix4x4/Matrix4x4.h"
+#include "Geometry3D/Geometry3D.h"
 
 /// --- Vector3の演算子オーバーロード ---
 

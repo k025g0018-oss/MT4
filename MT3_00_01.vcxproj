@@ -81,7 +81,7 @@
       <SDLCheck>true</SDLCheck>
       <PreprocessorDefinitions>_DEBUG;_WINDOWS;USE_IMGUI;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
-      <AdditionalIncludeDirectories>C:\KamataEngine\Adapter;C:\KamataEngine\External\imgui;C:\KamataEngine\External\KamataEngine\include;C:\KamataEngine\External\DirectXTex\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(ProjectDir)Source\Math;$(ProjectDir)Source\Draw;$(ProjectDir)Source\Objects;C:\KamataEngine\Adapter;C:\KamataEngine\External\imgui;C:\KamataEngine\External\KamataEngine\include;C:\KamataEngine\External\DirectXTex\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <LanguageStandard>stdcpp20</LanguageStandard>
       <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
       <TreatWarningAsError>true</TreatWarningAsError>
@@ -112,7 +112,7 @@ copy "$(WindowsSdkDir)bin\$(TargetPlatformVersion)\x64\dxil.dll" "$(TargetDir)dx
       <SDLCheck>true</SDLCheck>
       <PreprocessorDefinitions>NDEBUG;_WINDOWS;%(PreprocessorDefinitions);%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
-      <AdditionalIncludeDirectories>C:\KamataEngine\Adapter;C:\KamataEngine\External\KamataEngine\include;C:\KamataEngine\External\DirectXTex\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(ProjectDir)Source\Math;$(ProjectDir)Source\Draw;$(ProjectDir)Source\Objects;C:\KamataEngine\Adapter;C:\KamataEngine\External\imgui;C:\KamataEngine\External\KamataEngine\include;C:\KamataEngine\External\DirectXTex\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
       <Optimization>MinSpace</Optimization>
       <LanguageStandard>stdcpp20</LanguageStandard>
@@ -147,7 +147,7 @@ copy "$(WindowsSdkDir)bin\$(TargetPlatformVersion)\x64\dxil.dll" "$(TargetDir)dx
       <SDLCheck>true</SDLCheck>
       <PreprocessorDefinitions>NDEBUG;_WINDOWS;USE_IMGUI;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
-      <AdditionalIncludeDirectories>C:\KamataEngine\Adapter;C:\KamataEngine\External\imgui;C:\KamataEngine\External\KamataEngine\include;C:\KamataEngine\External\DirectXTex\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(ProjectDir)Source\Math;$(ProjectDir)Source\Draw;$(ProjectDir)Source\Objects;C:\KamataEngine\Adapter;C:\KamataEngine\External\imgui;C:\KamataEngine\External\KamataEngine\include;C:\KamataEngine\External\DirectXTex\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
       <Optimization>Disabled</Optimization>
       <LanguageStandard>stdcpp20</LanguageStandard>
@@ -179,9 +179,33 @@ copy "$(WindowsSdkDir)bin\$(TargetPlatformVersion)\x64\dxil.dll" "$(TargetDir)dx
   <ItemGroup>
     <ClCompile Include="C:\KamataEngine\Adapter\Novice.cpp" />
     <ClCompile Include="main.cpp" />
+    <ClCompile Include="Source\Draw\Draw3D\Draw3D.cpp" />
+    <ClCompile Include="Source\Draw\GridLine\GridLine.cpp" />
+    <ClCompile Include="Source\Math\Collision\Collision3D.cpp" />
+    <ClCompile Include="Source\Math\Matrix4x4\Matrix4x4.cpp" />
+    <ClCompile Include="Source\Math\Quaternion\Quaternion.cpp" />
+    <ClCompile Include="Source\Math\Vector\Vector2.cpp" />
+    <ClCompile Include="Source\Math\Vector\Vector3.cpp" />
+    <ClCompile Include="Source\Math\Vector\Vector4.cpp" />
+    <ClCompile Include="Source\Objects\Bike\Bike.cpp" />
+    <ClCompile Include="Source\Objects\JumpRamp\JumpRamp.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="C:\KamataEngine\Adapter\Novice.h" />
+    <ClInclude Include="Source\Draw\Draw3D\Draw3D.h" />
+    <ClInclude Include="Source\Draw\GridLine\GridLine.h" />
+    <ClInclude Include="Source\Math\Collision\Collision3D.h" />
+    <ClInclude Include="Source\Math\Easing\Easing.h" />
+    <ClInclude Include="Source\Math\Geometry3D\Geometry3D.h" />
+    <ClInclude Include="Source\Math\Matrix4x4\Matrix4x4.h" />
+    <ClInclude Include="Source\Math\Quaternion\Quaternion.h" />
+    <ClInclude Include="Source\Math\ScreenTransform2D\ScreenTransform2D.h" />
+    <ClInclude Include="Source\Math\Vector\Vector2.h" />
+    <ClInclude Include="Source\Math\Vector\Vector3.h" />
+    <ClInclude Include="Source\Math\Vector\Vector4.h" />
+    <ClInclude Include="Source\Objects\Bike\Bike.h" />
+    <ClInclude Include="Source\Objects\JumpRamp\JumpRamp.h" />
+    <ClInclude Include="Source\Objects\Spring\Spring.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

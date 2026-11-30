@@ -8,19 +8,19 @@
 #include <numbers>
 
 // インクルードするファイル
-#include "Vector2.h"
-#include "Vector3.h"
-#include "Vector4.h"
-#include "Matrix4x4.h"
-#include "Collision3D.h"
-#include "Geometry3D.h"
-#include "Draw3D.h"
-#include "Spring.h"
-#include "Easing.h"
-#include "Quaternion.h"
-#include "ScreenTransform2D.h"
-#include "JumpRamp.h"
-#include "Bike.h"
+#include "Vector/Vector2.h"
+#include "Vector/Vector3.h"
+#include "Vector/Vector4.h"
+#include "Matrix4x4/Matrix4x4.h"
+#include "Collision/Collision3D.h"
+#include "Geometry3D/Geometry3D.h"
+#include "Draw3D/Draw3D.h"
+#include "Spring/Spring.h"
+#include "Easing/Easing.h"
+#include "Quaternion/Quaternion.h"
+#include "ScreenTransform2D/ScreenTransform2D.h"
+#include "JumpRamp/JumpRamp.h"
+#include "Bike/Bike.h"
 
 const char kWindowTitle[] = "LE2B_17_タヤ_ナオユキ_MT4";
 
