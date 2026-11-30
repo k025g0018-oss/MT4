@@ -177,6 +177,8 @@ copy "$(WindowsSdkDir)bin\$(TargetPlatformVersion)\x64\dxil.dll" "$(TargetDir)dx
     </PostBuildEvent>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="Source\Objects\BezierRoad\BezierRoad.cpp" />
+    <ClCompile Include="Source\Math\Bezier\Bezier.cpp" />
     <ClCompile Include="C:\KamataEngine\Adapter\Novice.cpp" />
     <ClCompile Include="main.cpp" />
     <ClCompile Include="Source\Draw\Draw3D\Draw3D.cpp" />
@@ -191,6 +193,8 @@ copy "$(WindowsSdkDir)bin\$(TargetPlatformVersion)\x64\dxil.dll" "$(TargetDir)dx
     <ClCompile Include="Source\Objects\JumpRamp\JumpRamp.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="Source\Objects\BezierRoad\BezierRoad.h" />
+    <ClInclude Include="Source\Math\Bezier\Bezier.h" />
     <ClInclude Include="C:\KamataEngine\Adapter\Novice.h" />
     <ClInclude Include="Source\Draw\Draw3D\Draw3D.h" />
     <ClInclude Include="Source\Draw\GridLine\GridLine.h" />
