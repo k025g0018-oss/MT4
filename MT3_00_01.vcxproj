@@ -221,6 +221,7 @@ copy "$(WindowsSdkDir)bin\$(TargetPlatformVersion)\x64\dxil.dll" "$(TargetDir)dx
     <ClInclude Include="Geometry3D.h" />
     <ClInclude Include="Matrix4x4.h" />
     <ClInclude Include="Quaternion.h" />
+    <ClInclude Include="ScreenTransform2D.h" />
     <ClInclude Include="Spring.h" />
     <ClInclude Include="Vector2.h" />
     <ClInclude Include="Vector3.h" />

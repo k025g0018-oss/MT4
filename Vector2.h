@@ -50,4 +50,12 @@ Vector2 operator*(const Vector2& v, float scalar);
 /// <returns></returns>
 Vector2 operator*(float scalar, const Vector2& v);
 
+/// <summary>
+/// ベクトルをスカラーで割る (x と y をそれぞれ割る)
+/// </summary>
+/// <param name="v"></param>
+/// <param name="scalar"></param>
+/// <returns></returns>
+Vector2 operator/(const Vector2& v, float scalar);
+
 ///// ----- ===== ----- /////
