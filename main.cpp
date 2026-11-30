@@ -19,7 +19,7 @@
 #include "Easing.h"
 #include "Quaternion.h"
 
-const char kWindowTitle[] = "LE2B_17_タヤ_ナオユキ_MT3";
+const char kWindowTitle[] = "LE2B_17_タヤ_ナオユキ_MT4";
 
 ///// ----- 関数定義エリア ----- /////
 
