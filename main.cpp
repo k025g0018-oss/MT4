@@ -21,6 +21,7 @@
 #include "ScreenTransform2D/ScreenTransform2D.h"
 #include "JumpRamp/JumpRamp.h"
 #include "Bike/Bike.h"
+#include "BezierRoad/BezierRoad.h"
 
 const char kWindowTitle[] = "LE2B_17_タヤ_ナオユキ_MT4";
 
@@ -167,20 +168,10 @@ int WINAPI WinMain(_In_ HINSTANCE, _In_opt_ HINSTANCE, _In_ LPSTR, _In_ int) {
 	///// ----- 定義エリア ----- /////
 
 	// デルタタイム 1/60 秒
-	const float kDeltaTime = 1.0f / 60.0f;
+	// const float kDeltaTime = 1.0f / 60.0f;
 
-	/// --- 座標変換 ---
-
-	// 台の始点 (原点) の画面位置と、1m = 240px
-	ScreenTransform2D screen{
-		.origin{400.0f, 640.0f},
-		.pixelsPerMeter = 240.0f
-	};
-
-	/// --- 台とバイク ---
-
-	JumpRamp ramp;
-	Bike bike;
+	// ベジェ曲線の道
+	BezierRoad road;
 
 	///// ----- ===== ----- /////
 
@@ -200,11 +191,8 @@ int WINAPI WinMain(_In_ HINSTANCE, _In_opt_ HINSTANCE, _In_ LPSTR, _In_ int) {
 		/// ↓更新処理ここから
 		///
 
-		// バイクを台の上で動かす
-		bike.Update(keys, ramp, kDeltaTime);
-
-		// ImGui に x・f'(x)・向きを表示
-		bike.DrawImGui();
+		// t と p1 を ImGui で動かし、B(t) と B'(t) を計算
+		road.Update();
 
 		///
 		/// ↑更新処理ここまで
@@ -214,9 +202,8 @@ int WINAPI WinMain(_In_ HINSTANCE, _In_opt_ HINSTANCE, _In_ LPSTR, _In_ int) {
 		/// ↓描画処理ここから
 		///
 
-		// 台 → バイクの順に描く (バイクを上に重ねるため)
-		ramp.Draw(screen, static_cast<int>(screenSize.x));
-		bike.Draw(screen);
+		// 道・向きの線・点
+		road.Draw();
 
 		///
 		/// ↑描画処理ここまで

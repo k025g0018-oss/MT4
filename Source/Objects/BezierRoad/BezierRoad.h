@@ -48,7 +48,7 @@ private:
 	static constexpr float kP1MaxY = 570.0f;
 
 	// 色
-	static constexpr unsigned int kColorRoad = 0xFFFFFFFF;    // 白
-	static constexpr unsigned int kColorTangent = 0xFF4444FF; // 赤
-	static constexpr unsigned int kColorPoint = 0xFFAA44FF;   // オレンジ
+	static constexpr unsigned int kColorRoad = 0xFFFFFFFF;
+	static constexpr unsigned int kColorTangent = 0xFF4444FF;
+	static constexpr unsigned int kColorPoint = 0xFFAA44FF;
 };
