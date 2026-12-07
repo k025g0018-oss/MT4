@@ -22,6 +22,7 @@
 #include "JumpRamp/JumpRamp.h"
 #include "Bike/Bike.h"
 #include "BezierRoad/BezierRoad.h"
+#include "Car/Car.h"
 
 const char kWindowTitle[] = "LE2B_13_タヤ_ナオユキ_MT4";
 
@@ -168,10 +169,17 @@ int WINAPI WinMain(_In_ HINSTANCE, _In_opt_ HINSTANCE, _In_ LPSTR, _In_ int) {
 	///// ----- 定義エリア ----- /////
 
 	// デルタタイム 1/60 秒
-	// const float kDeltaTime = 1.0f / 60.0f;
+	const float kDeltaTime = 1.0f / 60.0f;
 
 	// ベジェ曲線の道
 	BezierRoad road;
+
+	/// --- 車 ---
+
+	// 車A:3 秒で走り切る (赤)
+	const float kCarADuration = 3.0f;
+	Car carA;
+	carA.Initialize(road, 0xFF3333FF);
 
 	///// ----- ===== ----- /////
 
@@ -191,6 +199,8 @@ int WINAPI WinMain(_In_ HINSTANCE, _In_opt_ HINSTANCE, _In_ LPSTR, _In_ int) {
 		/// ↓更新処理ここから
 		///
 
+		// 車A:t を deltaTime / 3 ずつ進める
+		carA.UpdateByTime(road, kCarADuration, kDeltaTime);
 
 		///
 		/// ↑更新処理ここまで
@@ -202,6 +212,9 @@ int WINAPI WinMain(_In_ HINSTANCE, _In_opt_ HINSTANCE, _In_ LPSTR, _In_ int) {
 
 		// 道
 		road.DrawRoad();
+
+		// 車
+		carA.Draw();
 
 		///
 		/// ↑描画処理ここまで

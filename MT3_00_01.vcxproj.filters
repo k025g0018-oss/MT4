@@ -56,131 +56,66 @@
     <ClCompile Include="C:\KamataEngine\Adapter\Novice.cpp">
       <Filter>KamataEngine\Adapter</Filter>
     </ClCompile>
-    <ClCompile Include="Matrix4x4.cpp">
-      <Filter>KamataEngine\Source\Math\Matrix4x4</Filter>
+    <ClCompile Include="Source\Objects\BezierRoad\BezierRoad.cpp">
+      <Filter>KamataEngine</Filter>
     </ClCompile>
-    <ClCompile Include="Vector2.cpp">
-      <Filter>KamataEngine\Source\Math\Vector\Vector2</Filter>
+    <ClCompile Include="Source\Math\Bezier\Bezier.cpp">
+      <Filter>KamataEngine</Filter>
     </ClCompile>
-    <ClCompile Include="Vector4.cpp">
-      <Filter>KamataEngine\Source\Math\Vector\Vector4</Filter>
+    <ClCompile Include="Source\Draw\Draw3D\Draw3D.cpp">
+      <Filter>KamataEngine</Filter>
     </ClCompile>
-    <ClCompile Include="Vector3.cpp">
-      <Filter>KamataEngine\Source\Math\Vector\Vector3</Filter>
+    <ClCompile Include="Source\Draw\GridLine\GridLine.cpp">
+      <Filter>KamataEngine</Filter>
     </ClCompile>
-    <ClCompile Include="Collision3D.cpp">
-      <Filter>KamataEngine\Source\Math\Collision\Collision3D</Filter>
+    <ClCompile Include="Source\Math\Collision\Collision3D.cpp">
+      <Filter>KamataEngine</Filter>
     </ClCompile>
-    <ClCompile Include="Draw3D.cpp">
-      <Filter>KamataEngine\Source\Draw3D</Filter>
+    <ClCompile Include="Source\Math\Matrix4x4\Matrix4x4.cpp">
+      <Filter>KamataEngine</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Math\Quaternion\Quaternion.cpp">
+      <Filter>KamataEngine</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Math\Vector\Vector2.cpp">
+      <Filter>KamataEngine</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Math\Vector\Vector3.cpp">
+      <Filter>KamataEngine</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Math\Vector\Vector4.cpp">
+      <Filter>KamataEngine</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Objects\Bike\Bike.cpp">
+      <Filter>KamataEngine</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Objects\JumpRamp\JumpRamp.cpp">
+      <Filter>KamataEngine</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Objects\Car\Car.cpp">
+      <Filter>KamataEngine</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="C:\KamataEngine\DirectXGame\audio\Audio.h">
-      <Filter>KamataEngine\Include</Filter>
-    </ClInclude>
-    <ClInclude Include="C:\KamataEngine\DirectXGame\2d\DebugText.h">
-      <Filter>KamataEngine\Include</Filter>
-    </ClInclude>
-    <ClInclude Include="C:\KamataEngine\DirectXGame\base\DirectXCommon.h">
-      <Filter>KamataEngine\Include</Filter>
-    </ClInclude>
-    <ClInclude Include="C:\KamataEngine\DirectXGame\scene\GameScene.h">
-      <Filter>KamataEngine\Include</Filter>
-    </ClInclude>
-    <ClInclude Include="C:\KamataEngine\DirectXGame\input\Input.h">
-      <Filter>KamataEngine\Include</Filter>
-    </ClInclude>
-    <ClInclude Include="C:\KamataEngine\DirectXGame\3d\Model.h">
-      <Filter>KamataEngine\Include</Filter>
-    </ClInclude>
-    <ClInclude Include="C:\KamataEngine\DirectXGame\base\SafeDelete.h">
-      <Filter>KamataEngine\Include</Filter>
-    </ClInclude>
-    <ClInclude Include="C:\KamataEngine\DirectXGame\2d\Sprite.h">
-      <Filter>KamataEngine\Include</Filter>
-    </ClInclude>
-    <ClInclude Include="C:\KamataEngine\DirectXGame\base\TextureManager.h">
-      <Filter>KamataEngine\Include</Filter>
-    </ClInclude>
-    <ClInclude Include="C:\KamataEngine\DirectXGame\base\WinApp.h">
-      <Filter>KamataEngine\Include</Filter>
-    </ClInclude>
-    <ClInclude Include="C:\KamataEngine\DirectXGame\3d\WorldTransform.h">
-      <Filter>KamataEngine\Include</Filter>
-    </ClInclude>
     <ClInclude Include="C:\KamataEngine\Adapter\Novice.h">
       <Filter>KamataEngine\Adapter</Filter>
     </ClInclude>
-    <ClInclude Include="C:\KamataEngine\DirectXGame\3d\CircleShadow.h">
-      <Filter>KamataEngine\Include</Filter>
-    </ClInclude>
-    <ClInclude Include="C:\KamataEngine\DirectXGame\3d\DebugCamera.h">
-      <Filter>KamataEngine\Include</Filter>
-    </ClInclude>
-    <ClInclude Include="C:\KamataEngine\DirectXGame\3d\DirectionalLight.h">
-      <Filter>KamataEngine\Include</Filter>
-    </ClInclude>
-    <ClInclude Include="C:\KamataEngine\DirectXGame\3d\LightGroup.h">
-      <Filter>KamataEngine\Include</Filter>
-    </ClInclude>
-    <ClInclude Include="C:\KamataEngine\DirectXGame\3d\Material.h">
-      <Filter>KamataEngine\Include</Filter>
-    </ClInclude>
-    <ClInclude Include="C:\KamataEngine\DirectXGame\3d\Mesh.h">
-      <Filter>KamataEngine\Include</Filter>
-    </ClInclude>
-    <ClInclude Include="C:\KamataEngine\DirectXGame\3d\PointLight.h">
-      <Filter>KamataEngine\Include</Filter>
-    </ClInclude>
-    <ClInclude Include="C:\KamataEngine\DirectXGame\3d\SpotLight.h">
-      <Filter>KamataEngine\Include</Filter>
-    </ClInclude>
-    <ClInclude Include="C:\KamataEngine\DirectXGame\base\StringUtility.h">
-      <Filter>KamataEngine\Include</Filter>
-    </ClInclude>
-    <ClInclude Include="..\DirectXGame\3d\Camera.h">
-      <Filter>KamataEngine\Include</Filter>
-    </ClInclude>
-    <ClInclude Include="C:\KamataEngine\DirectXGame\math\Matrix4x4.h">
-      <Filter>KamataEngine\Include</Filter>
-    </ClInclude>
-    <ClInclude Include="C:\KamataEngine\DirectXGame\math\Vector2.h">
-      <Filter>KamataEngine\Include</Filter>
-    </ClInclude>
-    <ClInclude Include="C:\KamataEngine\DirectXGame\math\Vector3.h">
-      <Filter>KamataEngine\Include</Filter>
-    </ClInclude>
-    <ClInclude Include="C:\KamataEngine\DirectXGame\math\Vector4.h">
-      <Filter>KamataEngine\Include</Filter>
-    </ClInclude>
-    <ClInclude Include="C:\KamataEngine\DirectXGame\2d\ImGuiManager.h">
-      <Filter>KamataEngine\Include</Filter>
-    </ClInclude>
-    <ClInclude Include="Matrix4x4.h">
-      <Filter>KamataEngine\Source\Math\Matrix4x4</Filter>
-    </ClInclude>
-    <ClInclude Include="Vector2.h">
-      <Filter>KamataEngine\Source\Math\Vector\Vector2</Filter>
-    </ClInclude>
-    <ClInclude Include="Vector4.h">
-      <Filter>KamataEngine\Source\Math\Vector\Vector4</Filter>
-    </ClInclude>
-    <ClInclude Include="Vector3.h">
-      <Filter>KamataEngine\Source\Math\Vector\Vector3</Filter>
-    </ClInclude>
-    <ClInclude Include="Collision3D.h">
-      <Filter>KamataEngine\Source\Math\Collision\Collision3D</Filter>
-    </ClInclude>
-    <ClInclude Include="Draw3D.h">
-      <Filter>KamataEngine\Source\Draw3D</Filter>
-    </ClInclude>
-    <ClInclude Include="Geometry3D.h">
-      <Filter>KamataEngine\Source\Geometry3D</Filter>
-    </ClInclude>
-    <ClInclude Include="Spring.h">
-      <Filter>KamataEngine\Source\Objects\Spring</Filter>
-    </ClInclude>
-    <ClInclude Include="Easing.h" />
+    <ClInclude Include="Source\Objects\BezierRoad\BezierRoad.h" />
+    <ClInclude Include="Source\Math\Bezier\Bezier.h" />
+    <ClInclude Include="Source\Draw\Draw3D\Draw3D.h" />
+    <ClInclude Include="Source\Draw\GridLine\GridLine.h" />
+    <ClInclude Include="Source\Math\Collision\Collision3D.h" />
+    <ClInclude Include="Source\Math\Easing\Easing.h" />
+    <ClInclude Include="Source\Math\Geometry3D\Geometry3D.h" />
+    <ClInclude Include="Source\Math\Matrix4x4\Matrix4x4.h" />
+    <ClInclude Include="Source\Math\Quaternion\Quaternion.h" />
+    <ClInclude Include="Source\Math\ScreenTransform2D\ScreenTransform2D.h" />
+    <ClInclude Include="Source\Math\Vector\Vector2.h" />
+    <ClInclude Include="Source\Math\Vector\Vector3.h" />
+    <ClInclude Include="Source\Math\Vector\Vector4.h" />
+    <ClInclude Include="Source\Objects\Bike\Bike.h" />
+    <ClInclude Include="Source\Objects\JumpRamp\JumpRamp.h" />
+    <ClInclude Include="Source\Objects\Spring\Spring.h" />
+    <ClInclude Include="Source\Objects\Car\Car.h" />
   </ItemGroup>
 </Project>
