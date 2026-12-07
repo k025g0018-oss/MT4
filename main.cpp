@@ -221,6 +221,34 @@ int WINAPI WinMain(_In_ HINSTANCE, _In_opt_ HINSTANCE, _In_ LPSTR, _In_ int) {
 		// 道
 		road.DrawRoad();
 
+		///// ----- ImGui ----- /////
+
+		ImGui::Begin("Speed");
+
+		/// --- 車Bの速さを変える ---
+
+		ImGui::SliderFloat("speed (B)", &speedB, 100.0f, 800.0f, "%.0f px/s");
+
+		// Ctrl + クリックの直接入力で範囲外にならないように収める
+		speedB = (std::clamp)(speedB, 100.0f, 800.0f);
+
+		ImGui::Separator();
+
+		/// --- 車A ---
+
+		ImGui::Text("Car A  t: %.3f", carA.GetT());
+		ImGui::Text("  measured speed: %.1f px/s", carA.GetMeasuredSpeed());
+
+		/// --- 車B ---
+
+		ImGui::Text("Car B  t: %.3f", carB.GetT());
+		ImGui::Text("  |B'(t)|: %.1f", carB.GetDerivativeLength());
+		ImGui::Text("  measured speed: %.1f px/s", carB.GetMeasuredSpeed());
+
+		ImGui::End();
+
+		///// ----- ===== ----- /////
+
 		// 車
 		carA.Draw();
 		carB.Draw();

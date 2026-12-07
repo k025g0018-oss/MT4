@@ -25,6 +25,13 @@ public:
 	// forward に先端を向けた三角形を描く
 	void Draw() const;
 
+
+	/// --- getter / setter ---
+
+	float GetT() const { return t_; }
+	float GetMeasuredSpeed() const { return measuredSpeed_; }
+	float GetDerivativeLength() const { return derivativeLength_; }
+
 private:
 	// t を進めた後の共通処理 (0 に戻す・位置・速さの計測・向き)
 	void UpdatePose(const BezierRoad& road, float deltaTime);
