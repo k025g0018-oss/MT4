@@ -49,23 +49,9 @@ void BezierRoad::Update() {
 
 void BezierRoad::Draw() const {
 
-	/// --- 道 (t を細かく区切って線でつなぐ) ---
+	/// --- 道 ---
 
-	for (int i = 0; i < kRoadSegments; ++i) {
-		// 隣り合う 2 つの t
-		float t0 = static_cast<float>(i) / static_cast<float>(kRoadSegments);
-		float t1 = static_cast<float>(i + 1) / static_cast<float>(kRoadSegments);
-
-		// それぞれの t での曲線上の点
-		Vector2 c0 = Bezier(p0_, p1_, p2_, t0);
-		Vector2 c1 = Bezier(p0_, p1_, p2_, t1);
-
-		Novice::DrawLine(
-			static_cast<int>(c0.x), static_cast<int>(c0.y),
-			static_cast<int>(c1.x), static_cast<int>(c1.y),
-			kColorRoad
-		);
-	}
+	DrawRoad();
 
 	/// --- 向きの線 (正規化して 120 倍) ---
 
@@ -85,6 +71,43 @@ void BezierRoad::Draw() const {
 		static_cast<int>(kPointRadius), static_cast<int>(kPointRadius),
 		0.0f, kColorPoint, kFillModeSolid
 	);
+}
+
+/// <summary>
+/// 道
+/// </summary>
+void BezierRoad::DrawRoad() const {
+
+	// t を細かく区切って、隣同士の点を線でつなぐ
+	for (int i = 0; i < kRoadSegments; ++i) {
+		// 隣り合う 2 つの t
+		float t0 = static_cast<float>(i) / static_cast<float>(kRoadSegments);
+		float t1 = static_cast<float>(i + 1) / static_cast<float>(kRoadSegments);
+
+		// それぞれの t での曲線上の点
+		Vector2 c0 = PositionAt(t0);
+		Vector2 c1 = PositionAt(t1);
+
+		Novice::DrawLine(
+			static_cast<int>(c0.x), static_cast<int>(c0.y),
+			static_cast<int>(c1.x), static_cast<int>(c1.y),
+			kColorRoad
+		);
+	}
+}
+
+///// ----- ===== ----- /////
+
+///// ----- 曲線の計算 ----- /////
+
+// 制御点は道が持っているので、t だけ渡せば位置がわかる
+Vector2 BezierRoad::PositionAt(float t) const {
+	return Bezier(p0_, p1_, p2_, t);
+}
+
+// 同じく、t だけ渡せば向きがわかる
+Vector2 BezierRoad::DerivativeAt(float t) const {
+	return BezierDerivative(p0_, p1_, p2_, t);
 }
 
 ///// ----- ===== ----- /////

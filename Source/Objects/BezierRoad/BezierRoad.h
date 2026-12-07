@@ -17,6 +17,27 @@ public:
 	// 道・向きの線・点を描く
 	void Draw() const;
 
+	/// <summary>
+	/// 道だけを描く
+	/// </summary>
+	void DrawRoad() const;
+
+	/// --- 曲線の計算 ---
+
+	/// <summary>
+	/// t を渡すと、道の上の位置 B(t) を返す
+	/// </summary>
+	/// <param name="t"></param>
+	/// <returns></returns>
+	Vector2 PositionAt(float t)const;
+
+	/// <summary>
+	/// t を渡すと、その位置の接線ベクトル B'(t) を返す
+	/// </summary>
+	/// <param name="t"></param>
+	/// <returns></returns>
+	Vector2 DerivativeAt(float t)const;
+
 private:
 	/// --- 制御点 (画面座標、y は下向き) ---
 

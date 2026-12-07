@@ -23,7 +23,7 @@
 #include "Bike/Bike.h"
 #include "BezierRoad/BezierRoad.h"
 
-const char kWindowTitle[] = "LE2B_17_タヤ_ナオユキ_MT4";
+const char kWindowTitle[] = "LE2B_13_タヤ_ナオユキ_MT4";
 
 ///// ----- 関数定義エリア ----- /////
 
@@ -191,8 +191,6 @@ int WINAPI WinMain(_In_ HINSTANCE, _In_opt_ HINSTANCE, _In_ LPSTR, _In_ int) {
 		/// ↓更新処理ここから
 		///
 
-		// t と p1 を ImGui で動かし、B(t) と B'(t) を計算
-		road.Update();
 
 		///
 		/// ↑更新処理ここまで
@@ -202,8 +200,8 @@ int WINAPI WinMain(_In_ HINSTANCE, _In_opt_ HINSTANCE, _In_ LPSTR, _In_ int) {
 		/// ↓描画処理ここから
 		///
 
-		// 道・向きの線・点
-		road.Draw();
+		// 道
+		road.DrawRoad();
 
 		///
 		/// ↑描画処理ここまで
