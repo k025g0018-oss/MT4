@@ -24,8 +24,24 @@ void Car::Initialize(const BezierRoad& road, unsigned int color) {
 ///// ----- 更新 ----- /////
 
 void Car::UpdateByTime(const BezierRoad& road, float duration, float deltaTime) {
+
 	// 3 秒なら 1 フレームで 1/180 ずつ増やす (場所によって速さは変わる)
 	t_ += deltaTime / duration;
+
+	UpdatePose(road, deltaTime);
+}
+
+void Car::UpdateBySpeed(const BezierRoad& road, float speed, float deltaTime) {
+
+	// 今の場所で t を 1 増やすと何 px 進むか
+	float length = Vector2::Length(road.DerivativeAt(t_));
+
+	// 長さ 0 では割れないので、その時は進めない
+	if (length > 0.0f) {
+		// 進みたい距離 (speed * deltaTime) を |B'(t)| で割ると、t の増やす量 h になる
+		float h = speed * deltaTime / length;
+		t_ += h;
+	}
 
 	UpdatePose(road, deltaTime);
 }

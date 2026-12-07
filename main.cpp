@@ -181,6 +181,11 @@ int WINAPI WinMain(_In_ HINSTANCE, _In_opt_ HINSTANCE, _In_ LPSTR, _In_ int) {
 	Car carA;
 	carA.Initialize(road, 0xFF3333FF);
 
+	// 車B:速さ speed で走る (青)
+	float speedB = 350.0f;
+	Car carB;
+	carB.Initialize(road, 0x1A3CFFFF);
+
 	///// ----- ===== ----- /////
 
 	///// ----- while (ループ処理) ----- /////
@@ -202,6 +207,9 @@ int WINAPI WinMain(_In_ HINSTANCE, _In_opt_ HINSTANCE, _In_ LPSTR, _In_ int) {
 		// 車A:t を deltaTime / 3 ずつ進める
 		carA.UpdateByTime(road, kCarADuration, kDeltaTime);
 
+		// 車B:速さ speed から t の増やし方を逆算して進める
+		carB.UpdateBySpeed(road, speedB, kDeltaTime);
+
 		///
 		/// ↑更新処理ここまで
 		///
@@ -215,6 +223,7 @@ int WINAPI WinMain(_In_ HINSTANCE, _In_opt_ HINSTANCE, _In_ LPSTR, _In_ int) {
 
 		// 車
 		carA.Draw();
+		carB.Draw();
 
 		///
 		/// ↑描画処理ここまで

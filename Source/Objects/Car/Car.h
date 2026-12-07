@@ -17,6 +17,9 @@ public:
 	// 車A:duration 秒で走り切るように、t を deltaTime / duration ずつ増やす
 	void UpdateByTime(const BezierRoad& road, float duration, float deltaTime);
 
+	// 車B:速さ speed (px/s) で走るように、t の増やす量を逆算する
+	void UpdateBySpeed(const BezierRoad& road, float speed, float deltaTime);
+
 	/// --- 描画 ---
 
 	// forward に先端を向けた三角形を描く
